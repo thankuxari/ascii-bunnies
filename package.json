@@ -1,0 +1,24 @@
+{
+  "name": "ascii-bunnies",
+  "version": "1.0.0",
+  "description": "ascii bunnies for node",
+  "keywords": [
+    "ascii",
+    "bunnies"
+  ],
+  "homepage": "https://github.com/thankuxari/ascii-bunnies#readme",
+  "bugs": {
+    "url": "https://github.com/thankuxari/ascii-bunnies/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thankuxari/ascii-bunnies.git"
+  },
+  "license": "ISC",
+  "author": "Konstantinos Charitos",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
